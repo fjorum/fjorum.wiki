@@ -7,18 +7,19 @@ Fjorum is based on the Ninja framework, which appears to be a lightweight altern
 * Freemarker Templates
 * Google Guice Injection and Transaction
 
-There is no main class, Ninja is started via Maven (ninja:run or jetty:run, the latter allowing debugging in IDEs). 
+There is no main class, Ninja is started via Maven (ninja:run or jetty:run, allowing debugging in IDEs). 
 
 The obvious candidates for a database were mySQL and PostgreSQL, and I decided to use the latter. I worked with both and PostgreSQL seems to have less issues while being closer to the SQL standard.
 
-For the frontend, I'm still not sure which responsible layout framework to use. Right now there is Twitter Bootstrap used in the templates, but I must say that I'm not really happy with it. Maybe we should consider alternatives (like Foundation) before it is to late to make a change. 
+For the front-end, I'm still not sure which responsible layout framework to use. Right now there is Twitter Bootstrap used in the templates, but I must say that I'm not really happy with it. Maybe we should consider alternatives (like Foundation) before it is to late to make a change. 
 
 # Project Guidelines #
 
 * The project language is English, please don't use any other languages for issues, comments etc. (however, the GUI will be written internationalized, having both a German and English translation)
+* Follow respected coding rules (DRY, KISS, SRP, YAGNI, LSP...)
 * The code base is Java 8 and uses the new language features (e.g. Lambdas, Optional is preferred to null values, LocalDateTime is used instead of Data etc). Please try to follow this "new" style.
 * Try to keep the code as simple and expressive as possible. Don't write long methods, don't nest if statements and for loops deeply. 
-* Think twice before adding new dependencies to the project.
-* Don't conjure heavy magick if it is not absolutely necessary.
+* Think twice before adding new dependencies to the project. Don't conjure heavy magick if it is not absolutely necessary.
 * Indicate "lose ends" (in the code or the template) clearly with TODO
-* Be careful when renaming stuff, there could be references not catched by the build (e.g. templates)
+* Be careful when renaming stuff, there could be references not catched by the build process (e.g. in templates)
+* Try to stay consistent, do things one way (e.g. use an Annotation, or do it in the code). If the "right" way isn't clear, take the time to discuss and to find a solution everyone can agree on. 
