@@ -10,9 +10,12 @@ However, there are some points in favor of fjorum:
 * I'm not a newbie, I write Java code for more than 15 years. 
 * I did a fair amount of research, and think I decided on a solid mix of modern technologies
 * The progress I made in a short time suggests, that for a little team the task to write a real forum isn't as impossible as it seems
+* I think I can find people in my network who have not the time to be a full-time team member, but help with specific tasks and decisions
 * Scott Adams (maker of Dilbert) wrote that the success of a project depends 50% on luck, and 50% on a good name. And I must say "fjorum" is an awesome name.
 
-If everything goes _really _ well, and we reach beta stage in good shape, I would try to get some funding for the project, so we can get at least some pizza, and maybe engage the next gear.
+I will continue to work on "fjorum", and I won't quit when nobody joins, but it would be more fun in a little team. However, if you don't have the time, I'm also always open for suggestions and pull requests. 
+
+If everything goes _really_ well, and we reach beta stage in good shape, I would try to get some funding for the project, so we can get at least some pizza, and maybe engage the next gear.
 
 # Technical Notes #
 
