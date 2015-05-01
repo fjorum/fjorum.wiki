@@ -19,16 +19,9 @@ If everything goes _really_ well, and "fjorum" reaches beta stage in good shape,
 
 # Technical Notes #
 
-Fjorum is based on the Ninja framework, which appears to be a lightweight alternative to Spring. This means we have the following technologies already included:
+Fjorum is based on Spring, which means that most needed technologies are already included. Further, the configuration overhead is minimized by using Spring Boot.
 
-* Embedded Jetty Web-Server
-* Hibernate
-* Freemarker Templates
-* Google Guice Injection and Transaction
-
-There is no main class, Ninja is started via Maven (ninja:run or better jetty:run, allowing debugging in IDEs). 
-
-The obvious candidates for a database were mySQL and PostgreSQL, and I decided to use the latter. I worked with both and PostgreSQL seems to have less issues while being closer to the SQL standard.
+The obvious candidates for a production database were mySQL and PostgreSQL, and I decided to use the latter. I worked with both and PostgreSQL seems to have less issues while being closer to the SQL standard. For development, an embedded H2 database will do.
 
 For the front-end, I'm still not sure which responsible layout framework to use. Right now there is Twitter Bootstrap used in the templates, but I must say that I'm not really happy with it. Maybe we should consider alternatives (like Foundation) before it is to late to make a change. 
 
