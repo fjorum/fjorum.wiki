@@ -18,10 +18,6 @@ The application feels clumsy in the current state, and probably everybody has id
 
 When the application grows, testing becomes more and more important (and I think other forum apps are so bad because this point was neglected). Especially the GUI is difficult to test, and while most programmers can write unit tests (JUnit, TestNG), we will need to write e.g. Selenium tests, too.
 
-## Installation ##
-
-Right now it would be a hassle for every non-programmer to install fjorum, it is not clear which settings need to be adapted, and it would be a security risk (e.g. the application secret in application.conf must be changed). This process needs to be simplified.
-
 ## Translation ##
 
 Having more than two languages available would be a big selling point. 
