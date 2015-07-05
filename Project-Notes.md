@@ -1,6 +1,6 @@
 # Project Notes #
 
-Right now fjorum is not much, just a few Java classes and Freemarker templates resembling vaguely the core of a forum application, cobbled together by one person - me. And I know very well that most projects never leave this first pre-alpha stage. 
+Right now fjorum is not much, just a few Java classes and Thymeleaf templates resembling vaguely the core of a forum application, cobbled together by one person - me. And I know very well that most projects never leave this first pre-alpha stage. 
 
 However, there are some points in favor of fjorum:
 
@@ -33,6 +33,6 @@ For the front-end, I'm still not sure which responsible layout framework to use.
 * The code base is Java 8 and uses the new language features (e.g. Lambdas, Optional is preferred to null values, LocalDateTime is used instead of Data etc). Please try to follow this "new" style.
 * Try to keep the code as simple and expressive as possible. Don't write long methods, don't nest if statements and for loops deeply. 
 * Think twice before adding new dependencies to the project. Don't conjure heavy magick if it is not absolutely necessary.
-* Indicate "lose ends" (in the code or the template) clearly with TODO
-* Be careful when renaming stuff, there could be references not catched by the build process (e.g. in templates)
-* Try to stay consistent, do things one way (e.g. use an Annotation, or do it in the code). If the "right" way isn't clear, take the time to discuss and to find a solution everyone can agree on. 
+* Indicate "lose ends" (in the code or the templates) clearly with TODO
+* Be careful when renaming stuff, there could be references not caught by the build process (e.g. in templates)
+* Try to stay consistent, do things one way (e.g. use an annotation, or do it in the code). If the "right" way isn't clear, take the time to discuss and to find a solution everyone can agree on. 
